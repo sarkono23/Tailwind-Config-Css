@@ -5,6 +5,37 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.4] 2024-06-23
+
+### Fixed
+- [#92](https://github.com/rogden/tailwind-config-viewer/issues/92#issuecomment-2178159103) Resolves issue related URL scheme on Windows for export command
+
+## [2.0.3] 2024-06-16
+
+### Fixed
+- [#92](https://github.com/rogden/tailwind-config-viewer/issues/92#issuecomment-2028626622) Resolves issue related URL scheme on Windows
+
+## [2.0.2] 2024-04-28
+
+### Fixed
+- [#93](https://github.com/rogden/tailwind-config-viewer/issues/93) Removed console.log (Thanks @ineshbose!)
+
+## [2.0.1] 2024-03-31
+
+### Fixed
+- Fixed issue where the default Tailwind config would always be displayed in the config viewer.
+
+## [2.0.0] 2024-03-28
+
+### Fixed
+- [#92](https://github.com/rogden/tailwind-config-viewer/issues/92) Fixed issue where Tailwind config files using ESM syntax would cause the config viewer to break. This fix requires Node >= 13 which is a breaking change and the reason for the major version bump.
+
+## [1.7.3] 2023-10-30
+
+### Fixed
+- [#90](https://github.com/rogden/tailwind-config-viewer/issues/90) Updated Koa Router version to fix dev server slowness
+- Typo in default typography example sentence 
+
 ## [1.7.2] 2022-09-07
 
 ### Fixed
